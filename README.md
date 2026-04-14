@@ -1,17 +1,32 @@
-# anime_catalog
+# Лабораторная работа №4: Flutter: списки, модели данных и карточки
 
-A new Flutter project.
+**Студент:** Дарья
+**Группа:** ИСП 233 
+**Дата сдачи:** 14.04.2026
 
-## Getting Started
+## Что изучили в ходе работы
 
-This project is a starting point for a Flutter application.
+- **Создание модели данных (класс `Anime`)** – научились описывать структуру данных с помощью Dart-класса с `final` полями и именованным `const` конструктором.
+- **Использование `ListView.builder`** – поняли разницу между `Column` и виртуализированным списком, который строит только видимые элементы, экономя ресурсы.
+- **Разработка переиспользуемого виджета `AnimeCard`** – освоили композицию виджетов (`Card`, `InkWell`, `Row`, `Column`), обработку нажатий и отображение иконок.
+- **Работа с `SnackBar`** – научились показывать всплывающие уведомления через `ScaffoldMessenger`.
+- **Настройка темы приложения (`ThemeData`, `ColorScheme.fromSeed`)** – познакомились с глобальной стилизацией Material-виджетов.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Инструкция по запуску
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Убедитесь, что установлен Flutter SDK (поддержка веб-платформы включена).
+2. Клонируйте репозиторий и перейдите в папку проекта:
+   ```bash
+   git clone <URL_вашего_репозитория>
+   cd Flutter_Lab4
+   ```
+3. Получите зависимости:
+```
+flutter pub get
+```
+
+4. Запустите приложение
+```
+flutter run -d chrome
+```
